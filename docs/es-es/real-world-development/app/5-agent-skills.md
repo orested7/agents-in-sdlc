@@ -31,6 +31,8 @@ Las habilidades pueden residir en la carpeta `.github/skills` de un proyecto par
 
 ## Explorar la habilidad
 
+Vamos a explorar la habilidad `quality-checks` que creó el equipo de Tailspin Toys para ejecutar pruebas unitarias, lint y comprobaciones de tipos.
+
 1. Si todavía no tienes abierto un lienzo **Files**, selecciona **+** en el panel de revisión y, después, **File**.
 2. Busca `.github/skills/quality-checks/SKILL.md`.
 3. Lee `name` y `description` al principio. Observa que la descripción ayuda a Copilot a comprender cuándo debe invocar la habilidad.

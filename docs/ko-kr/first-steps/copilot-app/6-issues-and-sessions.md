@@ -20,7 +20,7 @@ lastUpdated: 2026-10-05
 다음 프롬프트를 보냅니다.
 
 ```plaintext
-Review the space quiz and suggest three focused feature ideas that could each be completed in a short session. Create a separate GitHub issue for each idea with a clear title, user-focused description, and acceptance criteria. Do not implement them yet.
+space quiz를 검토하고 짧은 세션으로 각각 완료할 수 있는 집중된 기능 아이디어 3개를 제안합니다. 각 아이디어마다 명확한 제목, 사용자 중심 설명, 승인 기준을 포함한 별도의 GitHub 이슈를 만듭니다. 아직 구현하지 않습니다.
 ```
 
 **Issues**를 열고 이슈 3개를 검토한 다음, 가치가 명확하고 범위를 감당할 수 있는 이슈 하나를 선택합니다.
@@ -38,7 +38,7 @@ Review the space quiz and suggest three focused feature ideas that could each be
 5. 다음 프롬프트를 보냅니다.
 
    ```plaintext
-   Implement this issue completely. Keep the single-file, dependency-free design, test the behavior in the integrated browser, and summarize the changes when finished.
+   이 이슈를 완전히 구현합니다. 단일 파일로 종속성 없는 디자인을 유지하고, 통합 브라우저에서 동작을 테스트한 다음 완료되면 변경 사항을 요약합니다.
    ```
 
 새 워크트리는 검토하고 병합할 준비가 될 때까지 이 기능을 기본 브랜치와 격리합니다.

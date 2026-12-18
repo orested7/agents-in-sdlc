@@ -3,7 +3,7 @@ title: "레슨 2 - 별점 추가로 작은 성과 얻기"
 description: "GitHub Copilot app에서 첫 번째 에이전트 세션을 시작하고 게임 카드를 조금 변경한 다음 첫 번째 끌어오기 요청으로 병합합니다."
 authors:
   - geektrainer
-lastUpdated: 2026-07-09
+lastUpdated: 2026-10-22
 ---
 
 이전 레슨에서는 워크스페이스를 살펴보고 빠른 채팅을 사용했습니다. 이제 **에이전트 세션**을 시작하고 프로젝트를 처음으로 변경합니다. 변경 범위는 작게 유지합니다. 게임 데이터에는 이미 별점이 있지만 홈페이지의 게임 카드에는 아직 표시되지 않습니다. 에이전트에게 별점을 표시하도록 요청하고, 변경 내용을 검토하고, 첫 번째 끌어오기 요청으로 병합합니다.
@@ -36,7 +36,7 @@ Tailspin Toys의 각 게임에는 별점이 있을 수 있으며, 별점은 이�
 4. 프롬프트 상자 아래에서 **new working tree**와 **Interactive** 모드를 선택합니다. 다음 프롬프트로 변경을 요청합니다.
 
     ```plaintext
-    Show each game's starRating out of 5 in the game cards on the list page. If the rating is null, show "No rating yet". Keep the card layout as it is, add tests, and run the relevant checks.
+    목록 페이지의 게임 카드에 각 게임의 starRating을 5점 만점으로 표시합니다. 평점이 null이면 "No rating yet"을 표시합니다. 카드 레이아웃은 그대로 유지하고 테스트를 추가한 다음 관련 검사들을 실행합니다.
     ```
 
 5. <kbd>Enter</kbd>를 눌러 Copilot에 프롬프트를 보냅니다.
@@ -80,7 +80,7 @@ AI가 생성한 모든 변경 내용은 작더라도 병합하기 전에 검토�
 1. 다음 프롬프트로 Copilot에 앱을 시작하고 브라우저 캔버스에서 페이지를 열도록 요청합니다.
 
     ```plaintext
-    Start the app and open it in the browser canvas.
+    앱을 시작하고 브라우저 캔버스에서 엽니다.
     ```
 
 2. 잠시 후 앱이 시작되고 Copilot app 안에 브라우저 창이 열립니다.
@@ -88,7 +88,7 @@ AI가 생성한 모든 변경 내용은 작더라도 병합하기 전에 검토�
 4. 완료하면 다음 프롬프트로 이 세션에서 시작한 개발 서버를 중지하도록 Copilot에 요청합니다.
 
     ```plaintext
-    Stop the dev server and close the browser canvas.
+    개발 서버를 중지하고 브라우저 캔버스를 닫습니다.
     ```
 
 ## 첫 번째 끌어오기 요청 열기 및 병합
@@ -97,10 +97,11 @@ AI가 생성한 모든 변경 내용은 작더라도 병합하기 전에 검토�
 
 1. 오른쪽 위의 **Create PR**을 선택합니다.
 2. 메시지가 표시되면 **Sign in with your browser**를 선택하고 안내에 따라 인증합니다.
-3. Copilot이 PR을 만들기 시작합니다.
-4. 채팅 바로 위의 **PR** 버블을 선택하여 검토 창에서 PR을 열고 끌어오기 요청을 확인합니다. 필요에 따라 여기에서 PR을 검토할 수 있습니다.
-5. 준비가 되면 **Ready to merge**를 선택합니다.
-6. 새 대화 상자에서 **Merge pull request**를 선택하여 끌어오기 요청을 병합합니다.
+3. Copilot이 리포지토리 정책상 PR을 만들려면 일치하는 이슈가 필요하다고 안내하면, 해당 절차를 따르도록 확인합니다.
+4. Copilot이 PR을 만들기 시작합니다.
+5. 채팅 바로 위의 **PR** 버블을 선택하여 검토 창에서 PR을 열고 끌어오기 요청을 확인합니다. 필요에 따라 여기에서 PR을 검토할 수 있습니다.
+6. 준비가 되면 **Ready to merge**를 선택합니다.
+7. 새 대화 상자에서 **Merge pull request**를 선택하여 끌어오기 요청을 병합합니다.
 
 ## 요약 및 다음 단계
 
